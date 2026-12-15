@@ -1,4 +1,10 @@
- Hi there, I'm Huy 👋
+<div align="center">
+  <img src="./banner.png" alt="hoanghuy-eng Offshore Wind & Power Systems" width="100%" />
+</div>
+
+<br/>
+
+### Hi there, I'm Hoang Huy (`hoanghuy-eng`) 👋
 
 I am a 2nd-year **Power & Renewable Energy Engineering** student at **Ho Chi Minh City University of Technology and Education (HCMUTE)**. Grounded in traditional electrical engineering and power systems, I am focusing my studies on **Offshore Wind Power** and **Grid Integration**.
 
@@ -12,11 +18,11 @@ I am a 2nd-year **Power & Renewable Energy Engineering** student at **Ho Chi Min
 ---
 
 ### 🛠️ Tools & Technologies
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB%20%2F%20Simulink-0076A8?style=flat-square&logo=mathworks&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![AutoCAD](https://img.shields.io/badge/AutoCAD%20Electrical-E51937?style=flat-square&logo=autodesk&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB%20%2F%20Simulink-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![AutoCAD](https://img.shields.io/badge/AutoCAD%20Electrical-E51937?style=for-the-badge&logo=autodesk&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
