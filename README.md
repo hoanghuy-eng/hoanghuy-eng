@@ -1,4 +1,4 @@
- Hi there, I'm [Huy] 👋
+ Hi there, I'm Huy 👋
 
 I am a 2nd-year **Power & Renewable Energy Engineering** student at **Ho Chi Minh City University of Technology and Education (HCMUTE)**. Grounded in traditional electrical engineering and power systems, I am focusing my studies on **Offshore Wind Power** and **Grid Integration**.
 
@@ -30,5 +30,5 @@ I am a 2nd-year **Power & Renewable Energy Engineering** student at **Ho Chi Min
 
 ### 📫 Connect with Me
 - **University:** HCMUTE (Ho Chi Minh City, Vietnam)
-- **Email:** [lenguyenhoanghuy1410@gmail.com]
-- **LinkedIn:** [linkedin.com/in/hoanghuy-eng]
+- **Email:** lenguyenhoanghuy1410@gmail.com
+- **LinkedIn:** linkedin.com/in/hoanghuy-eng
